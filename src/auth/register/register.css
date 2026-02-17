@@ -1,0 +1,9 @@
+.ReactModal__Content.ReactModal__Content--after-open{
+    display: block;
+    margin: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 315px;
+    top: 30% !important;
+    transform: initial !important;
+}

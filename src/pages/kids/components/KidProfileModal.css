@@ -1,0 +1,914 @@
+/* Reference for modal sizing and breakpoints for all modals. */
+
+/* Add this at the top for the modal-page-open class */
+body.kpm__modal-page-open {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body.kpm__modal-page-open nav,
+body.kpm__modal-page-open header {
+  display: none !important;
+}
+
+.kpm__modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 9999; 
+  padding-top: 80px;
+}
+
+/* Modal Container */
+.kpm__modal-container {
+  width: 75%;
+  height: 77vh;
+  background-color: #fff;
+  border-radius: 27px;
+  overflow-y: auto;
+  position: relative;
+  padding: 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Close Button */
+.kpm__modal-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 10000; /* Even higher z-index to be above the modal overlay */
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.kpm__modal-close-btn:hover {
+  transform: scale(1.05);
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.kpm__modal-close-btn img {
+  width: 25px;
+  height: 25px;
+}
+
+/* Profile Container */
+.kpm__profile-container,
+.kpm__modal-profile-container {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Profile Header Section */
+.kpm__profile-header {
+  position: relative;
+  background-color: #fff;
+  text-align: center;
+  width: 100%;
+}
+
+.kpm__profile-bg, .kpm__mobile-profile-bg {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.kpm__mobile-profile-bg {
+  display: none;
+}
+
+.kpm__profile-header-text {
+  position: absolute;
+  top: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ffffff;
+  z-index: 1;
+}
+
+.kpm__profile-header-category {
+  font-size: 10px;
+  font-weight: 400;
+  background-color: #E0D9EF;
+  padding: 5px 5px;
+  border-radius: 40px;
+  text-align: center;
+  color: #293e4f;
+  width: fit-content;
+}
+
+.kpm__profile-header-name {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0;
+  color: white;
+}
+
+/* Profile Details Section */
+.kpm__profile-details {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.kpm__kid-profile-avatar {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  z-index: 10;
+  margin-top: -50px;
+}
+
+.kpm__kid-profile-avatar .rounded-circle {
+  width: 120px;
+  height: 120px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  background-color: #fff;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.kpm__profile-meta {
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  padding: 5px 0;
+  margin-bottom: -10px;
+}
+
+.kpm__profile-meta span {
+  display: block;
+  font-size: 14px;
+  margin: 3px 0;
+}
+
+/* Profile Actions (Sponsor Buttons) */
+.kpm__profile-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 15px;
+  margin-top: 5px;
+}
+
+.kpm__sponsorRegister,
+.kpm__sponsorAnonymous {
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 23px;
+  width: 190px;
+  height: 35px;
+  margin-bottom: 10px;
+}
+
+.kpm__sponsorRegister {
+  background-color: #333333;
+  color: white;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+.kpm__sponsorAnonymous {
+  background-color: #299D8E;
+  color: #ffffff;
+  border: none;
+}
+
+/* Dashboard Container */
+.kpm__dashboard-Container {
+  width: 95%;
+  max-width: 1200px;
+  min-height: 420px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 20px;
+  position: relative;
+  top: -60px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Tab Navigation */
+.kpm__tab-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+}
+
+.kpm__tab-button {
+  flex: 1;
+  background-color: transparent;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  color: rgba(0,0,0,0.65);
+  padding: 10px 15px;
+}
+
+.kpm__tab-button.kpm__active {
+  border-bottom: 2px solid #299D8E !important;
+}
+
+/* Tab Content Container */
+.kpm__tab-content-container {
+  min-height: 320px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  padding: 24px 32px 32px 32px;
+  box-sizing: border-box;
+}
+
+/* Tab Content - General */
+.kpm__tab-content {
+  width: 90%;
+  margin: 0 auto;
+  padding: 10px;
+  background-color: #fff;
+  color: rgba(0,0,0,0.65);
+}
+
+/* Profile Tab Content - New Layout */
+.kmp__TabTitle {
+  font-size: 18px;
+  font-weight: bold;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.kmp__profile-details-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kmp__profile-detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  
+}
+
+.kmp__profile-detail-item {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.kmp__detail-heading {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333333;
+  margin: 0;
+}
+
+.kmp__detail-value {
+  font-size: 14px;
+  font-weight: 400;
+  color: #757575;
+  margin: 0;
+}
+
+.kmp__profile-bio-section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.kmp__bio-heading {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  margin: 0;
+}
+
+.kmp__bio-text {
+  font-size: 14px;
+  font-weight: 400;
+  color: #757575;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.kmp__detail-heading-small {
+  font-size: 12px;
+  font-weight: 400;
+  color: #757575;
+  margin: 0;
+}
+
+.kmp__detail-value-small {
+  font-size: 12px;
+  font-weight: 400;
+  color: #757575;
+  margin: 0;
+}
+
+/* Existing Profile Info Buttons - Updated */
+.kmp__profile-info-btns {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.kmp__info-btn-Expense {
+  background-color: #299D8E;
+  border: 1px solid #299D8E;
+  border-radius: 11px;
+  padding: 5px 10px;
+}
+
+.kmp__expTitle {
+  font-size: 12px;
+  color: #15544c;
+  font-weight: 400;
+  line-height: 13px;
+  padding-top: 4px;
+  padding-bottom: 0;
+  margin-bottom: 4px;
+}
+
+.kmp__expVal {
+  font-size: 15px;
+  color: white;
+  font-weight: 500;
+  line-height: 16px;
+  padding-top: 4px;
+  padding-bottom: 0;
+  margin-bottom: 4px;
+}
+
+/* Expense Tab Content */
+.kpm__expense-cards {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+
+.kpm__expense-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #ebebeb;
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: #ffffff;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.kpm__expense-card.kpm__selected {
+  border: 1px solid #c0f5b7;
+  background-color: rgba(192, 245, 183, 0.1);
+}
+
+/* Enhanced green selection for expense cards */
+.kpm__expense-card.kpm__selected-green {
+  border: 2px solid #299D8E;
+  background-color: rgba(41, 157, 142, 0.1);
+  box-shadow: 0 4px 12px rgba(41, 157, 142, 0.2);
+}
+
+.kpm__expense-card-title-section {
+  display: flex;
+  justify-content: flex-start;
+  gap: 5px;
+  align-items: center;
+  width: 100%;
+}
+
+.kpm__expense-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  color: #585858;
+  padding: 0;
+  margin: 0;
+}
+
+.kpm__expense-card-title-priority {
+  font-size: 8px;
+  padding: 1px 4px;
+  border-radius: 40px;
+  font-weight: 400;
+  background: #299D8E;
+  color: white;
+  margin: 0;
+}
+
+.kpm__expense-card-title-priority-img {
+  width: 70px;
+  height: 90px;
+  position: absolute;
+  right: -25px;
+  top: -25px;
+}
+
+.kpm__expense-card-description {
+  font-size: 10px;
+  font-weight: 400;
+  color: #757575;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.kpm__expense-card-amount {
+  font-size: 12px;
+  font-weight: 500;
+  color: #333333;
+  padding: 0;
+  margin: 0;
+}
+
+.kpm__expense-card-pointers {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  opacity: 0;
+}
+
+.kpm__expense-card-pointer {
+  font-size: 10px;
+  font-weight: 500;
+  color: #333333;
+  padding: 2px 0;
+  margin: 0;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.kpm__dropDownButton {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+
+.kpm__dropDownImage {
+  width: 10px;
+  height: 6px;
+  transition: transform 0.3s ease;
+}
+
+.kpm__dropDownImage.kpm__rotated {
+  transform: rotate(180deg);
+}
+
+.kpm__expense-bottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+/* New Total Display Section */
+.kpm__total-display {
+  display: flex;
+  align-items: flex-end;
+  align-items: center;
+  gap: 10px;
+  background-color: #f8f9fa;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #299D8E;
+}
+
+.kpm__total-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333333;
+  margin: 0;
+}
+
+.kpm__total-amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: #299D8E;
+  margin: 0;
+}
+
+.kpm__expense-bottom-title {
+  font-size: 12px;
+  font-weight: 400;
+  color: #757575;
+  padding: 0;
+  margin: 0;
+}
+
+.kpm__expense-bottom-button {
+  background-color: #4c504a;
+  color: #ffffff;
+  border: 1px solid #4c504a;
+  border-radius: 23px;
+  padding: 6px 9px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px !important;
+  font-size: 15px;
+  font-weight: 500;
+  width: 150px;
+  margin-top: 30px;
+}
+
+/* Photos Tab Content */
+.kpm__photos-container {
+  position: relative;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpm__photos-slider {
+  display: flex;
+  gap: 15px;
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.kpm__photo-item {
+  flex: 0 0 calc(25% - 12px);
+  transition: all 0.3s ease;
+}
+
+.kpm__photo-item.kpm__hidden {
+  display: none;
+}
+
+.kpm__photo-item.kpm__visible {
+  display: block;
+}
+
+.kpm__photo-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.kpm__photo-img:hover {
+  transform: scale(1.05);
+}
+
+.kpm__slider-nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #299D8E;
+  color: transparent;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 24px;
+  z-index: 2;
+  transition: background-color 0.3s ease;
+}
+
+.kpm__slider-nav-button img {
+  height: 27px;
+  width: 19px;
+  align-self: center;
+}
+
+.kpm__slider-nav-button.kpm__prev {
+  left: 0;
+}
+
+.kpm__slider-nav-button.kpm__next {
+  right: 0;
+}
+
+/* Documents Tab Content */
+.kpm__document-gallery {
+  padding: 15px;
+}
+
+.kpm__document-item {
+  padding: 10px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.kpm__document-item a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* Locked Content (for Photos and Documents tabs) */
+.kpm__locked-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.kpm__locked-content-inner {
+  display: flex;
+  background-color: #9ad1ca;
+  width: 100%;
+  padding: 15px;
+  padding-left: 10%;
+  border-radius: 8px;
+  align-items: center;
+  gap: 45px;
+}
+
+.kpm__locked-content .kpm__lockImage {
+  height: 38px;
+  width: 38px;
+  object-fit: contain;
+}
+
+.kpm__locked-content-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Loading State - used in the component */
+.loader {
+  /* Styles for the Loader component should be defined */
+}
+
+.kpm__profile-meta.sorted {
+  margin-top: 5.5rem; /* default for smaller screens */
+}
+
+@media (max-width: 768px) {
+  .kpm__profile-meta.sorted {
+    margin-top: 3rem;
+  }
+}
+
+/* All Media Queries - Grouped Together */
+@media (max-width: 992px) {
+  .kpm__modal-container {
+    width: 70%;
+    height: 70vh;
+  }
+}
+
+@media (max-width: 777px) {
+  .kpm__photos-container {
+    padding: 20px 30px;
+  }
+
+  .kpm__photo-item {
+    flex: 0 0 100%;
+  }
+
+  .kpm__photo-img {
+    height: 250px;
+  }
+
+  .kpm__slider-nav-button {
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .kpm__expense-card-title-priority-img {
+    width: 18px;
+    height: 19px;
+    position: unset;
+  }
+
+  .kpm__sponsorAnonymous {
+    margin-bottom: 10px;
+  }
+  
+  .kpm__modal-overlay {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    top: 0;
+    z-index: 9999; /* Ensures it's above navbar */
+    background-color: #ffffff; /* Full white background on mobile */
+  }
+  
+  .kpm__modal-container {
+    width: 100%;
+    height: 100vh; /* Full viewport height */
+    border-radius: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-shadow: none;
+    margin: 0;
+  }
+
+  .kpm__expense-bottom {
+    margin-top: 10px;
+    margin-bottom: 40px;
+  }
+  
+  .kpm__modal-close-btn {
+    top: 20px;
+    right: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 10000; /* Higher than modal overlay */
+    color: white;
+  }
+  
+  .kpm__modal-close-btn img {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .kpm__profile-bg {
+    display: none;
+  }
+  
+  .kpm__mobile-profile-bg {
+    display: block;
+  }
+  
+  .kpm__kid-profile-avatar .rounded-circle {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .kpm__profile-header-name {
+    font-size: 24px;
+  }
+  
+  .kpm__profile-meta {
+    margin-top: 50px;
+  }
+  
+  .kpm__profile-meta span {
+    font-size: 10px;
+  }
+  
+  .kpm__tab-navigation {
+    flex-wrap: wrap;
+  }
+  
+  .kpm__tab-button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  
+  .kpm__expense-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .kpm__expense-card {
+    width: 100%;
+    max-width: 300px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Mobile Profile Layout */
+  .kmp__profile-detail-row {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  
+  .kmp__profile-details-grid {
+    gap: 10px;
+  }
+  
+  .kmp__profile-info-btns {
+    justify-content: center;
+  }
+  
+  .kmp__info-btn-Expense {
+    padding: 5px 10px;
+    width: fit-content;
+  }
+  
+  .kpm__dropDownButton {
+    display: block;
+  }
+
+  /* Mobile Total Display */
+  .kpm__total-display {
+    padding: 8px 15px;
+    gap: 2px;
+    flex-direction: column;
+  }
+
+  .kpm__total-label {
+    font-size: 14px;
+  }
+
+  .kpm__total-amount {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .kpm__expense-card-pointers.kpm__visible {
+    max-height: 100px;
+    opacity: 1;
+    transition: max-height 0.3s ease-in, opacity 0.3s ease-in;
+  }
+  
+  .kpm__expense-card-pointers.kpm__visible .kpm__expense-card-pointer {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 768px) {
+  .kpm__expense-card-pointers {
+    max-height: 100px;
+    opacity: 1;
+    overflow: visible;
+  }
+  
+  .kpm__expense-card-pointer {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .kpm__dashboard-Container {
+    max-width: 98vw;
+    min-height: 320px;
+    border-radius: 14px;
+  }
+  
+  .kpm__tab-content-container {
+    padding: 16px 8px 24px 8px;
+  }
+}

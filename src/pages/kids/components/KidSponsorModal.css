@@ -1,0 +1,955 @@
+.ksm__sponsor-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 9999;
+  padding-top: 80px;
+}
+
+
+/* Modal Container */
+.ksm__sponsor-modal-container {
+  width: 75%;
+  height: 77vh;
+  background-color: #fff;
+  border-radius: 27px;
+  overflow-y: auto;
+  position: relative;
+  padding: 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Close Button */
+.ksm__sponsor-modal-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 10000; /* Even higher z-index to be above the modal overlay */
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.ksm__sponsor-modal-close-btn:hover {
+  transform: scale(1.05);
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.ksm__sponsor-modal-close-btn img {
+  width: 25px;
+  height: 25px;
+}
+
+/* Sponsor Modal Styling */
+.ksm__sponsorModalContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: 100%;
+}
+
+.ksm__headerBackground {
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.ksm__desktopBg {
+  width: 100%;
+  height: 150px;
+  display: block;
+  background-color: #299d8e;
+
+}
+
+.ksm__mobileViewSponsorBg {
+  display: none;
+}
+
+.ksm__sponsorModalSubContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ksm__sponsorHeading {
+  position: absolute;
+  top: 30px;
+  z-index: 100;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.ksm__sponsorModalContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 90%;
+  margin: 0 auto;
+  margin-top: 2rem;
+  gap: 1rem;
+}
+
+.ksm__sponsorModalContentLeft {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  max-width: 300px;
+  height: 350px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: white;
+}
+
+.ksm__leftContentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.ksm__leftContentHeaderLeft {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.ksm__dropDownButton {
+  background-color: transparent;
+  border: none;
+  max-width: fit-content;
+  max-height: fit-content;
+  cursor: pointer;
+  display: none;
+}
+
+.ksm__dropDownButton img {
+  width: 10px;
+  height: 6px;
+}
+
+.ksm__kidImage {
+  height: 89px;
+  width: 89px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ksm__kidInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+}
+
+.ksm__kidNameLeft {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__kidInfoText {
+  font-size: 18px;
+  font-weight: 400;
+  color: #757575;
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__leftContentBody {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.ksm__leftBioHeading {
+  font-size: 18px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.65);
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__leftBioText {
+  font-size: 16px;
+  font-weight: 400;
+  color: #757575;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  overflow-wrap: break-word;
+}
+
+.ksm__leftContentEducation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.ksm__educationHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 10px;
+  width: 100%;
+}
+
+.ksm__leftEducationHeading {
+  font-size: 18px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.65);
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__leftEducationText {
+  font-size: 16px;
+  font-weight: 400;
+  color: #757575;
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__leftContentBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 3rem;
+  gap: 1rem;
+}
+
+.ksm__leftEndComp {
+  background-color: #e8e8e8;
+  padding: 6px 8px;
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+  color: #505050;
+  margin: 0;
+}
+
+.ksm__sponsorModalContentRight {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  height: 100%;
+  position: relative;
+}
+
+.ksm__contentRightHeading {
+  font-size: 26px;
+  font-weight: 600;
+  color: #000000;
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__contentRightText {
+  font-size: 18px;
+  font-weight: 400;
+  color: #757575;
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__timePeriodContainer {
+  width: 100%;
+}
+
+.ksm__becomeMentor {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.ksm__toggleButton {
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__mentorText {
+  font-size: 18px;
+  font-weight: 400;
+  color: #757575;
+  margin: 0;
+  padding: 0;
+}
+
+.ksm__mentoringDesc {
+  width: 80%;
+  padding: 20px;
+  background-color: #eff6ff;
+  border: 1px solid #299d83;
+  border-radius: 20px;
+  animation: fadeIn 0.5s ease;
+  margin-top: 10px;
+  position: relative;
+}
+
+.ksm__mentoringDescTitle {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.5);
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__mentoringDescInfo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #299d8e;
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__contentRightBottom {
+  display: flex;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.ksm__NextButton {
+  width: 40rem;
+  max-width: 100%;
+  margin-top: 2rem;
+  background-color: #293e4f;
+  border-radius: 20px;
+  color: #fdc513;
+  padding: 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+  border: 1.5px solid #293e4f;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.ksm__NextButton:hover {
+  background-color: #299d8e;
+  color: #fff;
+  border-color: #299d8e;
+  outline: none;
+}
+
+/* Modal Bottom Section with Steps */
+.ksm__modalBottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 30px 0;
+  width: 100%;
+}
+
+.ksm__stepItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Base Step Number Style */
+.ksm__stepNumber {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Active Step Style */
+.ksm__stepNumber.active {
+  background-color: white;
+  color: #5CA280;
+  border: 1px solid #5CA280;
+}
+
+/* Inactive Step Style */
+.ksm__stepNumber.inactive {
+  background-color: white;
+  color: #737B7D;
+  border: 1px solid #737B7D;
+}
+
+/* Completed Step Style */
+.ksm__stepNumber.completed {
+  background-color: #299d8e;
+  color: white;
+  border: 1px solid #299d8e;
+}
+
+/* Tick Icon for Completed Steps */
+.ksm__tickIcon {
+  color: #FDC513;
+  font-weight: normal;
+}
+
+/* Step Label Styles */
+.ksm__stepLabel {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.ksm__stepLabel.active {
+  color: #299d8e;
+}
+
+.ksm__stepLabel.inactive {
+  color: #737B7D;
+}
+
+.ksm__stepLabel.completed {
+  color: #299d8e;
+}
+
+/* Horizontal Line Styles */
+.ksm__horizontalLine {
+  width: 80px;
+  height: 4px;
+  border-radius: 2px;
+  margin: 12px 10px;
+  transition: background-color 0.3s ease;
+}
+
+.ksm__horizontalLine.active {
+  background-color: #299d8e;
+}
+
+.ksm__horizontalLine.inactive {
+  background-color: #CFD2D5;
+}
+
+.ksm__horizontalLine.completed {
+  background-color: #299d8e
+}
+
+/* Step 2 Container Styles */
+.ksm__sponsorModalStep2Container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+}
+
+.ksm__sponsorModalStep2Container .ksm__backHeader {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.ksm__sponsorModalStep2Container .ksm__backButton {
+  height: 38px;
+  width: 38px;
+  cursor: pointer;
+}
+
+.ksm__sponsorModalStep2Container .ksm__step2Title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #000000;
+  padding: 0;
+  margin: 0;
+  margin-bottom: 20px;
+}
+
+.ksm__sponsorModalStep2Container .ksm__inputForm {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.ksm__sponsorModalStep2Container .ksm__inputFieldContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0px;
+  width: 100%;
+}
+
+.ksm__sponsorModalStep2Container .ksm__inputField {
+  font-size: 20px;
+  font-weight: 400;
+  color: #757575;
+  padding: 0;
+  margin: 0;
+}
+
+.ksm__sponsorModalStep2Container .ksm__inputArea {
+  font-size: 18px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.71);
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #E0E0E0;
+  border-radius: 10px;
+  margin-top: 5px;
+}
+
+.ksm__sponsorModalStep2Container .ksm__paymentButton {
+  width: 100%;
+  background-color: #293e4f;
+  border-radius: 20px;
+  color: #fdc513;
+  padding: 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ksm__sponsorModalStep2Container .ksm__paymentButton:hover {
+  background-color: #299d8e;
+  color: #fff;
+}
+
+/* Step 3 (Confirmation) Container Styles */
+.ksm__sponsorModalStep3Container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+}
+
+.ksm__sponsorModalStep3Container .ksm__step3Title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #5CA280;
+  margin: 0 0 10px 0;
+}
+
+.ksm__sponsorModalStep3Container .ksm__step3Subtitle {
+  font-size: 20px;
+  font-weight: 500;
+  color: #000000;
+  margin: 0 0 20px 0;
+}
+
+.ksm__sponsorModalStep3Container .ksm__confirmationDetails {
+  background-color: #f9f9f9;
+  border-radius: 15px;
+  padding: 20px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.ksm__sponsorModalStep3Container .ksm__confirmationDetails p {
+  font-size: 16px;
+  color: #505050;
+  margin: 10px 0;
+}
+
+.ksm__sponsorModalStep3Container .ksm__closeButton {
+  background-color: #5CA280;
+  border-radius: 20px;
+  color: white;
+  padding: 10px 40px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ksm__sponsorModalStep3Container .ksm__closeButton:hover {
+  background-color: #4a917a;
+}
+
+.ksm__mobileViewModalBottom {
+  display: none;
+}
+
+/* Animation for mentoring description */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .ksm__sponsor-modal-container {
+    width: 70%;
+    height: 70vh;
+  }
+  
+  .ksm__sponsorModalContent {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .ksm__sponsorModalContentLeft,
+  .ksm__sponsorModalContentRight {
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .ksm__horizontalLine {
+    width: 40px;
+  }
+  
+  .ksm__sponsorHeading {
+    top: 30px;
+  }
+  
+  .ksm__NextButton {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .ksm__sponsor-modal-overlay {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    top: 0;
+    z-index: 9999;
+    background-color: #ffffff;
+  }
+  
+  .ksm__sponsor-modal-container {
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-shadow: none;
+    margin: 0;
+  }
+  
+  .ksm__sponsorModalContent {
+    width: 90%;
+    margin: 0 auto;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    margin-top: 1rem;
+  }
+  
+  .ksm__mobileViewSponsorBg {
+    display: block;
+    background-color: #299d8e;
+    /* height: 70%; */
+  }
+  
+  .ksm__desktopBg {
+    display: none;
+    width: 100%;
+    height: auto;
+  }
+  
+  .ksm__sponsorHeading {
+    font-size: 24px;
+    top: 60px;
+  }
+
+  .ksm__dropDownButton {
+    display: block;
+  }
+
+  .ksm__hidden-content {
+    display: none;
+  }
+
+  .ksm__visible-content {
+    display: block;
+    transition: all 0.5s ease;
+  }
+  
+  .ksm__sponsorModalContentRight {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 1 100% !important;
+    box-sizing: border-box !important;
+    padding: 20px !important;
+  }
+  
+  .ksm__sponsorModalContentLeft {
+    width: 90%;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+  
+  .ksm__sponsorModalStep1Container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  
+  .ksm__contentRightHeading {
+    font-size: 20px;
+    color: #626262;
+  }
+  
+  .ksm__contentRightText {
+    font-size: 12px;
+  }
+  
+  .ksm__modalBottom {
+    display: none;
+  }
+  
+  .ksm__timePeriodContainer {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__timePeriodContainer select {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__becomeMentor {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__contentRightBottom {
+    width: 100% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__NextButton {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__mentoringDesc {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__sponsor-modal-container .ksm__sponsorModalContainer .ksm__sponsorModalSubContainer .ksm__sponsorModalContent .ksm__sponsorModalContentRight .ksm__sponsorModalStep1Container {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__sponsor-modal-container .ksm__sponsorModalContent .ksm__sponsorModalContentRight {
+    width: 100% !important;
+    flex: auto !important;
+    padding: 20px !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__sponsor-modal-container .ksm__sponsorModalContent .ksm__sponsorModalContentRight .ksm__sponsorModalStep1Container .ksm__timePeriodContainer select {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__mentorText {
+    font-size: 12px;
+  }
+  
+  .ksm__mentoringDescTitle {
+    font-size: 12px;
+  }
+  
+  .ksm__mentoringDescInfo {
+    font-size: 14px;
+  }
+  
+  .ksm__kidNameLeft {
+    font-size: 14px;
+  }
+  
+  .ksm__kidImage {
+    height: 60px;
+    width: 60px;
+  }
+  
+  .ksm__kidInfoText {
+    font-size: 12px;
+  }
+  
+  .ksm__leftBioHeading {
+    font-size: 14px;
+  }
+  
+  .ksm__leftBioText {
+    font-size: 12px;
+  }
+  
+  .ksm__leftEducationHeading {
+    font-size: 14px;
+  }
+  
+  .ksm__leftEducationText {
+    font-size: 12px;
+  }
+  
+  .ksm__leftContentBottom {
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 2rem;
+  }
+  
+  .ksm__leftEndComp {
+    width: auto !important;
+    min-width: 80px !important;
+    max-width: 30% !important; 
+    flex: 1 1 auto !important;
+    text-align: center !important;
+    margin: 5px !important;
+    box-sizing: border-box !important;
+  }
+  
+  .ksm__visible-content {
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .ksm__mobileViewModalBottom {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    bottom: 30px;
+    margin-bottom: 20px;
+  }
+  
+  .ksm__mobileViewNextButton,
+  .ksm__mobileViewpaymentButton {
+    width: 85%;
+    margin: 0 auto;
+    max-height: fit-content;
+    background-color: #293e4f;
+    border-radius: 20px;
+    color: #fdc513;
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    margin-top: 3rem;
+    margin-bottom: 7rem;
+    transition: background-color 0.3s ease;
+    z-index: 200;
+  }
+  
+  .ksm__NextButton,
+  .ksm__paymentButton {
+    display: none;
+  }
+}
+
+.ksm__inputArea {
+  font-size: 18px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.71);
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #E0E0E0;
+  border-radius: 10px;
+  margin-top: 5px;
+}
+
+.ksm__inputError {
+  border-color: #ff4d4f;
+  background-color: #fff2f0;
+}
+
+.ksm__errorText {
+  color: #ff4d4f;
+  font-size: 14px;
+  margin-top: 4px;
+  margin-bottom: 0;
+}
+
+.ksm__mentorToggleContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 1200px) {
+  .ksm__mentorToggleContainer {
+    width: 100%;
+    max-width: 100%;
+  }
+  .ksm__toggleButton {
+    margin-right: 12px;
+  }
+  .ksm__mentorText {
+    font-size: 1rem;
+    flex: 1;
+  }
+}
